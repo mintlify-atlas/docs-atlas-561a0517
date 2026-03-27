@@ -1,80 +1,74 @@
 ---
 title: "Quickstart"
-description: "Start building awesome documentation in minutes"
+description: "Instala YimMenu y empieza a usarlo en minutos"
 ---
 
-## Get started in three steps
+Esta guía te lleva desde cero hasta tener YimMenu funcionando en GTA V en el menor tiempo posible.
 
-Get your documentation site running locally and make your first customization.
+<Warning>
+  Antes de descargar cualquier archivo DLL, **desactiva tu antivirus temporalmente**. Los mod menus como YimMenu son detectados como amenazas por falsos positivos. Descarga siempre desde este repositorio o desde el Discord oficial para garantizar que el archivo no ha sido modificado.
+</Warning>
 
-### Step 1: Set up your local environment
+<Steps>
+  <Step title="Descarga el inyector">
+    Necesitas un inyector de DLL para cargar YimMenu en el proceso de GTA V. Sin él, la DLL no se puede ejecutar.
 
-<AccordionGroup>
-  <Accordion icon="copy" title="Clone your docs locally">
-    During the onboarding process, you created a GitHub repository with your docs content if you didn't already have one. You can find a link to this repository in your [dashboard](https://dashboard.mintlify.com).
-    
-    To clone the repository locally so that you can make and preview changes to your docs, follow the [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) guide in the GitHub docs.
-  </Accordion>
-  <Accordion icon="rectangle-terminal" title="Start the preview server">
-    1. Install the Mintlify CLI: `npm i -g mint`
-    2. Navigate to your docs directory and run: `mint dev`
-    3. Open `http://localhost:3000` to see your docs live!
-    
-    <Tip>Your preview updates automatically as you edit files.</Tip>
-  </Accordion>
-</AccordionGroup>
+    Dirígete a la página [Inyector](/injector) y descarga el RTX Injector o Process Hacker según tu preferencia.
 
-### Step 2: Deploy your changes
+    Si es tu primera vez, se recomienda el **RTX Injector** por ser más sencillo de usar.
+  </Step>
 
-<AccordionGroup>
-  <Accordion icon="github" title="Install our GitHub app">
-    Install the Mintlify GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app).
-    
-    Our GitHub app automatically deploys your changes to your docs site, so you don't need to manage deployments yourself.
-</Accordion>
-<Accordion icon="palette" title="Update your site name and colors">
-    For a first change, let's update the name and colors of your docs site.
+  <Step title="Elige la versión de YimMenu">
+    RTX Server ofrece dos versiones de YimMenu con características distintas:
 
-    1. Open `docs.json` in your editor.
-    2. Change the `"name"` field to your project name.
-    3. Update the `"colors"` to match your brand.
-    4. Save and see your changes instantly at `http://localhost:3000`.
+    | Versión | Archivo | Descripción |
+    |---|---|---|
+    | **Enhanced** | `YimMenuV2-RojoT-Español-0.8.dll` | Versión mejorada con interfaz y menús en español. Incluye funciones adicionales sobre la base original de YimMenu. |
+    | **Legacy** | `YimMenu.dll` | La versión clásica y estable de YimMenu. Interfaz en inglés, ampliamente probada y compatible. |
 
-    <Tip>Try changing the primary color to see an immediate difference!</Tip>
-  </Accordion>
-</AccordionGroup>
+    - Elige **Enhanced** si quieres la interfaz en español y las últimas funciones añadidas por RojoT.
+    - Elige **Legacy** si prefieres estabilidad y compatibilidad con más scripts y configuraciones.
 
-### Step 3: Go live
+    Descarga el archivo DLL correspondiente desde el repositorio o desde el Discord.
+  </Step>
 
-<Accordion icon="rocket" title="Publish your docs">
-  1. Commit and push your changes.
-  2. Your docs will update and be live in moments!
-</Accordion>
+  <Step title="Instala FSL para modear con más seguridad">
+    FSL redirige el guardado de partida de GTA V a tu ordenador en lugar de los servidores de Rockstar. Esto reduce significativamente el riesgo de ban al usar mod menus.
 
-## Next steps
+    Consulta la guía completa en [FSL](/yimmenu/fsl) para saber cómo instalar el archivo `winmm.dll` en la carpeta de GTA V.
 
-Now that you have your docs running, explore these key features:
+    <Info>
+      Con FSL activo, todo el progreso que hagas al modear se guarda solo de forma local. Si eliminas el archivo `winmm.dll`, GTA V volverá a usar tu guardado normal de Rockstar y perderás los cambios hechos con FSL.
+    </Info>
+  </Step>
 
-<CardGroup cols={2}>
+  <Step title="Inyecta la DLL en GTA V">
+    Con el inyector descargado y la DLL lista, sigue estos pasos:
 
-<Card title="Write Content" icon="pen-to-square" href="/essentials/markdown">
-  Learn MDX syntax and start writing your documentation.
-</Card>
+    1. Abre GTA V y espera a que cargue completamente hasta estar en el juego (en línea o historia).
+    2. Abre el inyector **como administrador** (clic derecho → "Ejecutar como administrador").
+    3. Selecciona el proceso `GTA5.exe` en el inyector.
+    4. Carga el archivo DLL de YimMenu que descargaste.
+    5. Pulsa el botón de inyectar.
 
-<Card title="Customize style" icon="palette" href="/essentials/settings">
-  Make your docs match your brand perfectly.
-</Card>
+    Si la inyección es correcta, verás aparecer el menú de YimMenu dentro del juego. Por defecto, la tecla para abrir el menú suele ser `Insert`.
 
-<Card title="Add code examples" icon="square-code" href="/essentials/code">
-  Include syntax-highlighted code blocks.
-</Card>
+    Para instrucciones detalladas del proceso de inyección, consulta la página [Inyector](/injector).
+  </Step>
 
-<Card title="API documentation" icon="code" href="/api-reference/introduction">
-  Auto-generate API docs from OpenAPI specs.
-</Card>
+  <Step title="Usa los scripts de YimMenu">
+    Una vez que YimMenu está funcionando, puedes ampliar sus capacidades con scripts Lua adicionales.
 
-</CardGroup>
+    Consulta la colección disponible en [Scripts](/yimmenu/scripts) para descargar e instalar scripts compatibles con tu versión de YimMenu.
 
-<Note>
-  **Need help?** See our [full documentation](https://mintlify.com/docs) or join our [community](https://mintlify.com/community).
-</Note>
+    <Tip>
+      Los scripts Lua se colocan normalmente en la carpeta `YimMenu/scripts/` dentro del directorio de GTA V. Asegúrate de usar scripts compatibles con la versión de YimMenu que hayas elegido (Enhanced o Legacy).
+    </Tip>
+  </Step>
+</Steps>
+
+## ¿Tienes problemas?
+
+Si el menú no aparece, el juego cierra, o el inyector da error, consulta la guía de [Solución de problemas](/troubleshooting/overview).
+
+También puedes pedir ayuda directamente en el [Discord de RTX Server](https://discord.gg/b4bEeWZ4zA).

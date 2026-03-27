@@ -1,0 +1,80 @@
+---
+title: "Vehículos"
+description: "Archivos de coches personalizados para YimMenu"
+---
+
+Los archivos de vehículos del servidor RTX son packs de coches personalizados compatibles con el **spawner de vehículos de YimMenu**. Cada pack contiene listas de modelos con sus nombres y hashes, listas que YimMenu carga directamente para que puedas invocar cualquier coche desde el menú sin necesidad de modificar archivos del juego.
+
+El servidor RTX mantiene dos ramas de archivos según la versión de GTA V y de YimMenu que utilices:
+
+<CardGroup cols={2}>
+  <Card title="COCHES ENHACES" icon="bolt">
+    Archivos optimizados para **YimMenu Enhanced**, compatible con las versiones actuales de GTA V (1.73 en adelante). Aprovecha las mejoras internas del cliente Enhanced.
+  </Card>
+  <Card title="COCHES LEGACY" icon="clock">
+    Archivos para **YimMenu Legacy**, diseñados para GTA V **1.72 y versiones anteriores**. Mantienen compatibilidad con el formato antiguo de YimMenu.
+  </Card>
+</CardGroup>
+
+<Warning>
+  No mezcles los archivos de una versión con la otra. Los archivos de **COCHES ENHACES** no funcionan con YimMenu Legacy y viceversa. Usar los archivos incorrectos puede provocar que el spawner de vehículos no muestre ningún coche o que YimMenu falle al arrancar.
+</Warning>
+
+## Instrucciones de instalación
+
+Antes de empezar, identifica qué versión de GTA V tienes instalada y qué rama de YimMenu estás usando (Enhanced o Legacy).
+
+<Tabs>
+  <Tab title="YimMenu Enhanced">
+    <Steps>
+      <Step title="Confirma tu versión de GTA V">
+        Abre el Rockstar Games Launcher, ve a **Mi biblioteca → GTA V → Detalles** y verifica que tu versión sea **1.73 o superior**. YimMenu Enhanced solo es compatible con estas versiones.
+      </Step>
+      <Step title="Descarga los archivos de COCHES ENHACES">
+        Accede al servidor de [Discord de RTX Server](https://discord.gg/b4bEeWZ4zA) y descarga el pack más reciente de vehículos Enhanced. Los archivos tendrán extensión `.json` o `.txt` según el formato que use tu versión de YimMenu Enhanced.
+      </Step>
+      <Step title="Coloca los archivos en la carpeta de YimMenu">
+        Copia los archivos descargados dentro de la carpeta de YimMenu Enhanced en tu instalación de GTA V. La ruta habitual es:
+
+        ```text
+        GTA V/
+        └── YimMenu/
+            └── vehicles/
+        ```
+
+        Si la carpeta `vehicles` no existe, créala manualmente.
+      </Step>
+      <Step title="Accede a los vehículos desde YimMenu">
+        Inicia GTA V con YimMenu Enhanced cargado. Ve a **YimMenu → Vehicle Spawner** y selecciona la categoría correspondiente al pack que instalaste. Los coches aparecerán listados y listos para ser invocados.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="YimMenu Legacy">
+    <Steps>
+      <Step title="Confirma tu versión de GTA V">
+        Verifica que tu GTA V sea la versión **1.72 o anterior**. YimMenu Legacy está diseñado específicamente para estas versiones y no es compatible con actualizaciones recientes del juego.
+      </Step>
+      <Step title="Descarga los archivos de COCHES LEGACY">
+        Accede al servidor de [Discord de RTX Server](https://discord.gg/b4bEeWZ4zA) y descarga el pack de vehículos Legacy. Asegúrate de descargar la versión etiquetada como **Legacy** para evitar incompatibilidades.
+      </Step>
+      <Step title="Coloca los archivos en la carpeta de YimMenu">
+        Copia los archivos descargados dentro de la carpeta de YimMenu Legacy. La ruta habitual es:
+
+        ```text
+        GTA V/
+        └── YimMenu/
+            └── vehicles/
+        ```
+
+        Si la carpeta `vehicles` no existe, créala manualmente antes de copiar los archivos.
+      </Step>
+      <Step title="Accede a los vehículos desde YimMenu">
+        Inicia GTA V con YimMenu Legacy cargado. Ve a **YimMenu → Vehicle Spawner** y selecciona la categoría del pack instalado. Los coches estarán disponibles para ser invocados directamente desde el menú.
+      </Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+<Note>
+  El servidor RTX publica packs de vehículos actualizados de forma periódica en su servidor de Discord. Únete para recibir notificaciones cuando se añadan coches nuevos o se actualicen los archivos existentes para nuevas versiones de GTA V.
+</Note>

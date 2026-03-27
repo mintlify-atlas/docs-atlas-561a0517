@@ -1,0 +1,104 @@
+---
+title: "Inyector"
+description: "Descarga y usa el inyector para cargar YimMenu en GTA V"
+---
+
+## ¿Qué es un inyector de DLL?
+
+Un inyector de DLL es una herramienta que carga un archivo `.dll` (biblioteca de enlace dinámico) dentro de un proceso en ejecución. En el caso de GTA V, el inyector introduce la DLL de YimMenu dentro del proceso `GTA5.exe`, lo que permite al mod menu ejecutarse con acceso completo a la memoria y funciones del juego.
+
+Sin un inyector, el juego no tiene forma de cargar una DLL externa: es el paso imprescindible para que cualquier mod menu basado en DLL funcione.
+
+<Warning>
+  Los inyectores de DLL pueden ser detectados como malware por los antivirus debido a cómo interactúan con otros procesos. Esto es un **falso positivo**. Desactiva tu antivirus antes de descargar o usar el inyector, y descarga únicamente desde las fuentes oficiales indicadas en esta página.
+
+  Además, el inyector debe ejecutarse **como administrador** para poder acceder al proceso de GTA V. Si no lo haces, la inyección fallará.
+</Warning>
+
+## Inyectores disponibles
+
+RTX Server recomienda dos inyectores:
+
+<CardGroup cols={2}>
+  <Card title="RTX Injector" icon="syringe" href="https://github.com/aitor1234567899/RTX-inyector">
+    El inyector oficial del proyecto RTX Server. Sencillo, directo y pensado para usar con YimMenu.
+  </Card>
+  <Card title="Process Hacker" icon="gear" href="https://sourceforge.net/projects/processhacker/">
+    Herramienta avanzada de gestión de procesos que también permite inyectar DLLs. Recomendada para usuarios con más experiencia.
+  </Card>
+</CardGroup>
+
+Si es tu primera vez, usa el **RTX Injector**: es la opción más simple y está diseñada específicamente para este flujo de trabajo.
+
+## Requisitos previos
+
+- GTA V instalado y con una sesión activa (el juego debe estar abierto y en ejecución).
+- La DLL de YimMenu descargada (`YimMenuV2-RojoT-Español-0.8.dll` para Enhanced o `YimMenu.dll` para Legacy).
+- Antivirus desactivado temporalmente.
+- El inyector descargado desde uno de los enlaces anteriores.
+
+## Proceso de inyección
+
+<Steps>
+  <Step title="Abre GTA V y espera a estar en el juego">
+    Inicia GTA V y espera a que cargue completamente. Debes estar dentro del juego — en el modo historia o en GTA Online — antes de inyectar.
+
+    No inyectes durante las pantallas de carga: espera a que el personaje esté en el mundo y el juego sea completamente interactivo.
+  </Step>
+
+  <Step title="Ejecuta el inyector como administrador">
+    Localiza el ejecutable del inyector que descargaste. Haz clic derecho sobre él y selecciona **"Ejecutar como administrador"**.
+
+    Esto es necesario para que el inyector tenga los permisos suficientes para acceder al proceso `GTA5.exe`.
+
+    <Info>
+      Si Windows muestra un aviso de UAC (Control de cuentas de usuario), pulsa "Sí" para continuar.
+    </Info>
+  </Step>
+
+  <Step title="Selecciona el proceso GTA5.exe">
+    Dentro del inyector, busca la lista de procesos en ejecución y selecciona `GTA5.exe`.
+
+    Si no aparece en la lista, asegúrate de que GTA V está abierto y en ejecución. Puede ser necesario actualizar la lista de procesos.
+  </Step>
+
+  <Step title="Carga el archivo DLL de YimMenu">
+    Usa el botón de selección de archivo del inyector para localizar y cargar la DLL de YimMenu:
+
+    - **Enhanced**: `YimMenuV2-RojoT-Español-0.8.dll`
+    - **Legacy**: `YimMenu.dll`
+
+    Asegúrate de seleccionar el archivo correcto según la versión que hayas descargado.
+  </Step>
+
+  <Step title="Inyecta y abre el menú">
+    Pulsa el botón de inyectar. Si todo va bien, en pocos segundos el mod menu aparecerá dentro de GTA V.
+
+    La tecla predeterminada para abrir y cerrar el menú de YimMenu es `Insert` en el teclado.
+
+    <Check>
+      Si ves el menú de YimMenu en pantalla, la inyección se ha completado correctamente.
+    </Check>
+  </Step>
+</Steps>
+
+## Problemas frecuentes
+
+<AccordionGroup>
+  <Accordion title="El inyector no encuentra GTA5.exe">
+    Asegúrate de que GTA V está completamente cargado y en ejecución antes de abrir el inyector. Si el juego está en una pantalla de carga, espera a que termine.
+  </Accordion>
+  <Accordion title="La inyección falla o el juego se cierra">
+    Comprueba que estás ejecutando el inyector como administrador. Si el antivirus sigue activo, puede estar bloqueando la operación. Desactívalo y vuelve a intentarlo.
+  </Accordion>
+  <Accordion title="El menú no aparece tras inyectar">
+    Prueba a pulsar la tecla `Insert`. Si sigue sin aparecer, puede que la DLL no sea compatible con tu versión actual de GTA V. Consulta el Discord para obtener la versión más actualizada.
+  </Accordion>
+  <Accordion title="El antivirus elimina el inyector o la DLL automáticamente">
+    Añade la carpeta donde guardas los archivos a las exclusiones de tu antivirus, o desactívalo mientras usas estas herramientas. Los falsos positivos son habituales con software de inyección de DLLs.
+  </Accordion>
+</AccordionGroup>
+
+## ¿Necesitas ayuda?
+
+Si sigues teniendo problemas, pide ayuda en el [Discord de RTX Server](https://discord.gg/b4bEeWZ4zA) o consulta la guía de [Solución de problemas](/troubleshooting/overview).

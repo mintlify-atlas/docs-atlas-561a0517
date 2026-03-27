@@ -1,0 +1,66 @@
+---
+title: "Antivirus de Windows"
+description: "Cómo desactivar Windows Defender temporalmente para descargar e instalar mod menus"
+---
+
+Windows Defender, el antivirus integrado en Windows, bloquea o elimina automáticamente los mod menus de GTA V. Esto no significa que el archivo sea peligroso: es un **falso positivo**.
+
+## ¿Qué es un falso positivo?
+
+Un falso positivo ocurre cuando un antivirus marca como amenaza un archivo que en realidad no lo es. Los mod menus de GTA V son detectados así porque:
+
+- **Inyectan código** en el proceso del juego para modificar su comportamiento.
+- **Modifican la memoria** del ejecutable en tiempo real.
+- **Realizan cambios** en archivos del sistema de juego que los antivirus consideran sospechosos.
+
+Estas técnicas son idénticas a las que utilizan ciertos tipos de malware, por lo que el antivirus los bloquea preventivamente aunque no tengan ningún comportamiento malicioso.
+
+<Info>
+  Esto no es exclusivo de RTX Server. Todos los mod menus de GTA V, sin excepción, son detectados como falsos positivos por Windows Defender y otros antivirus. Es una consecuencia directa de cómo funcionan este tipo de herramientas.
+</Info>
+
+## Cómo desactivar Windows Defender temporalmente
+
+<Steps>
+  <Step title="Abre la Seguridad de Windows">
+    Haz clic en el menú **Inicio** y escribe `Seguridad de Windows`. Abre la aplicación cuando aparezca en los resultados.
+  </Step>
+  <Step title="Accede a Protección contra virus y amenazas">
+    En el panel principal, haz clic en **Protección contra virus y amenazas**.
+  </Step>
+  <Step title="Administra la configuración de protección">
+    Desplázate hacia abajo hasta la sección **Configuración de Protección contra virus y amenazas** y haz clic en **Administrar la configuración**.
+  </Step>
+  <Step title="Desactiva la protección en tiempo real">
+    Localiza la opción **Protección en tiempo real** y cambia el interruptor a **Desactivado**. Windows puede pedirte confirmación de administrador; acéptala.
+  </Step>
+  <Step title="Descarga e instala el mod menu">
+    Con la protección desactivada, descarga el archivo desde el enlace oficial de RTX Server e instálalo siguiendo las instrucciones correspondientes.
+  </Step>
+  <Step title="Vuelve a activar la protección">
+    Una vez completada la instalación, regresa a **Protección en tiempo real** y vuelve a activar el interruptor. No dejes el antivirus desactivado más tiempo del necesario.
+  </Step>
+</Steps>
+
+<Warning>
+  Recuerda volver a activar Windows Defender en cuanto termines la instalación. Tener el antivirus desactivado expone tu equipo a amenazas reales. Desactívalo solo el tiempo estrictamente necesario para completar el proceso.
+</Warning>
+
+## Si Windows Defender ya eliminó el archivo
+
+Si el antivirus detectó y eliminó el archivo antes de que pudieras instalarlo, sigue estos pasos:
+
+<Steps>
+  <Step title="Abre el historial de protección">
+    En la sección **Protección contra virus y amenazas**, haz clic en **Historial de protección**.
+  </Step>
+  <Step title="Localiza la amenaza detectada">
+    Busca el archivo del mod menu en la lista de elementos en cuarentena o eliminados.
+  </Step>
+  <Step title="Restaura el archivo">
+    Selecciona el elemento y haz clic en **Acciones** → **Restaurar**. Esto devuelve el archivo a su ubicación original.
+  </Step>
+  <Step title="Añade una exclusión (opcional)">
+    Para evitar que vuelva a ser eliminado, puedes añadir la carpeta de instalación del mod menu como exclusión en la configuración de Windows Defender antes de volver a activar la protección en tiempo real.
+  </Step>
+</Steps>

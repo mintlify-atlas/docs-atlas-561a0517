@@ -1,0 +1,72 @@
+{
+  "projectType": "general",
+  "projectName": "RTX Server",
+  "projectDescription": "A GTA V modding resource hub providing mod menus, Lua scripts, vehicle files, outfits, and setup guides for YimMenu.",
+  "theme": "palm",
+  "primaryColor": "#5c64f4",
+  "lightColor": "#acb4fc",
+  "darkColor": "#ffffff",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "injector"
+            ]
+          },
+          {
+            "group": "YimMenu",
+            "pages": [
+              "yimmenu/overview",
+              "yimmenu/fsl",
+              "yimmenu/scripts"
+            ]
+          },
+          {
+            "group": "Content Packs",
+            "pages": [
+              "content/vehicles",
+              "content/outfits"
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "pages": [
+              "troubleshooting/overview",
+              "troubleshooting/antivirus",
+              "troubleshooting/browser-download",
+              "troubleshooting/extraction"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "YimMenu mod menu DLL files (Enhanced and Legacy versions)",
+    "FSL (FiveM Save Local) system for local game saves",
+    "Lua scripts for YimMenu including submenus and utility scripts",
+    "Custom vehicle files for YimMenu (Enhanced and Legacy)",
+    "Outfit files for character customization",
+    "Step-by-step troubleshooting guides for common issues",
+    "Injector tool links for loading mod menus",
+    "Discord community for updated files and support"
+  ],
+  "publicApiSurface": [
+    "YimMenu Enhanced DLL (YimMenuV2-RojoT-Español-0.8.dll)",
+    "YimMenu Legacy DLL (YimMenu.dll)",
+    "FSL winmm.dll (local save bypass)",
+    "Csyon SubMenu V9.3.8 Legacy 1.72 Edition (Lua script)",
+    "Ultimate Menu V2.8 1.72 Legacy (Lua script)",
+    "Silent Night v0.0.5 (Lua script)",
+    "SoloMissions (Lua script)",
+    "Uthensia (Lua script)",
+    "Prize Vehicles (Lua script)",
+    "Service Transactions (Lua script)"
+  ]
+}

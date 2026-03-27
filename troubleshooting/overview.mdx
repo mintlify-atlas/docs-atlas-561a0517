@@ -1,0 +1,47 @@
+---
+title: "Solución de problemas"
+description: "Guía para resolver los problemas más comunes al descargar e instalar mod menus en GTA V"
+---
+
+Los mod menus modifican el comportamiento del juego inyectando código en los procesos de GTA V. Esta técnica es necesaria para que funcionen, pero también hace que los antivirus y navegadores los detecten como amenazas aunque no lo sean. Se trata de **falsos positivos**: el software de seguridad los marca como sospechosos por cómo funcionan, no porque sean maliciosos.
+
+Esta sección recoge los tres problemas más habituales al descargar e instalar recursos de RTX Server, con instrucciones paso a paso para resolverlos.
+
+<CardGroup cols={2}>
+  <Card title="Antivirus de Windows" icon="shield" href="/troubleshooting/antivirus">
+    Windows Defender bloquea o elimina el mod menu automáticamente. Aprende cómo desactivarlo temporalmente para poder instalarlo.
+  </Card>
+  <Card title="Google no deja descargar" icon="globe" href="/troubleshooting/browser-download">
+    Chrome o Edge bloquean la descarga con una advertencia de seguridad. Aprende cómo forzar la descarga de todas formas.
+  </Card>
+  <Card title="Problemas al descomprimir" icon="archive" href="/troubleshooting/extraction">
+    El extractor nativo de Windows 11 falla con algunos archivos comprimidos. Instala WinRAR para resolverlo.
+  </Card>
+  <Card title="Comunidad y soporte" icon="discord" href="https://discord.gg/b4bEeWZ4zA">
+    ¿Tu problema no está aquí? Únete al Discord de RTX Server y pide ayuda directamente al equipo.
+  </Card>
+</CardGroup>
+
+## Preguntas frecuentes
+
+<AccordionGroup>
+  <Accordion title="¿Es seguro desactivar el antivirus para instalar un mod menu?">
+    Los mod menus de RTX Server son falsos positivos: son detectados como amenazas porque modifican e inyectan código en GTA V, que es exactamente lo que hacen los virus, pero con un propósito completamente diferente. Dicho esto, desactivar el antivirus siempre conlleva un riesgo. Descarga únicamente desde los enlaces oficiales de RTX Server y vuelve a activar el antivirus en cuanto termines la instalación.
+  </Accordion>
+  <Accordion title="¿Por qué Chrome bloquea la descarga si el archivo no es un virus?">
+    Chrome y Edge incluyen un sistema de análisis de seguridad propio que revisa los archivos descargados. Los mod menus activan esta detección porque su código es similar al de programas que inyectan procesos o modifican ejecutables. La advertencia no significa que el archivo sea peligroso, solo que el navegador no puede verificarlo automáticamente.
+  </Accordion>
+  <Accordion title="¿Por qué falla la descompresión en Windows 11?">
+    El extractor integrado de Windows 11 tiene problemas de compatibilidad con ciertos formatos o versiones de compresión utilizados en algunos archivos `.zip` y `.rar`. WinRAR es más robusto y maneja correctamente estos casos.
+  </Accordion>
+  <Accordion title="¿Tengo que desactivar el antivirus cada vez que instale una actualización?">
+    Sí. Cada vez que descargues una versión nueva del mod menu tendrás que repetir el proceso: desactivar Windows Defender, descargar el archivo, instalarlo y volver a activar la protección.
+  </Accordion>
+  <Accordion title="¿Solo pasa con RTX Server o con todos los mod menus?">
+    Ocurre con todos los mod menus de GTA V, independientemente del que uses. Es una consecuencia directa de cómo funcionan este tipo de herramientas: todos inyectan código en el proceso del juego, y todos son detectados como falsos positivos por los antivirus.
+  </Accordion>
+</AccordionGroup>
+
+<Note>
+  Si sigues teniendo problemas después de leer estas guías, pide ayuda en el servidor de Discord oficial de RTX Server: [discord.gg/b4bEeWZ4zA](https://discord.gg/b4bEeWZ4zA). El equipo y la comunidad pueden ayudarte directamente.
+</Note>

@@ -1,0 +1,62 @@
+---
+title: "FSL — Guardado Local"
+description: "Sistema de guardado local para usar mod menus con menor riesgo"
+---
+
+FSL es un sistema que permite que GTA V guarde tu partida directamente en tu ordenador en lugar de hacerlo en los servidores en la nube de Rockstar. Esto es especialmente útil cuando usas mod menus, ya que el progreso modificado no se sincroniza con Rockstar, reduciendo el riesgo de ban en tu cuenta real.
+
+## Cómo funciona FSL
+
+FSL funciona mediante un archivo llamado `winmm.dll` que se coloca en la carpeta de instalación de GTA V. Cuando este archivo está presente, el juego intercepta las operaciones de guardado y las redirige al almacenamiento local de tu PC en lugar de enviarlas a la nube de Rockstar.
+
+- El progreso del juego se guarda en tu PC localmente
+- Los cambios realizados con mod menus no afectan a tu cuenta real de Rockstar
+- El archivo `winmm.dll` actúa como intermediario entre el juego y el sistema de guardado
+
+<Warning>
+  El progreso guardado con FSL es **exclusivamente local**. Si en algún momento eliminas o mueves el archivo `winmm.dll`, el juego volverá a usar el guardado normal de Rockstar en la nube, y todo el progreso acumulado con FSL se perderá. No hay forma de transferir el guardado local a la nube de Rockstar.
+</Warning>
+
+## Partidas públicas con FSL
+
+Es posible jugar en sesiones públicas de GTA Online usando FSL, pero existe una condición importante que debes cumplir.
+
+<Note>
+  Para jugar en partidas públicas con FSL debes ser el **HOST** de la sesión, es decir, tú debes crear la sesión. Una vez dentro, puedes usar el imán de jugadores de YimMenu para llenar la sesión con otros jugadores. Si te unes a una sesión creada por otra persona y no eres el host, FSL no funcionará correctamente.
+</Note>
+
+## Instalación
+
+<Steps>
+  <Step title="Descarga FSL desde GitHub">
+    Accede al repositorio oficial de FSL en GitHub y descarga la última versión disponible. El enlace al repositorio está disponible en el servidor de Discord de RTX Server.
+  </Step>
+  <Step title="Descomprime el archivo">
+    Una vez descargado, descomprime el archivo `.zip` o `.rar` en una carpeta temporal de tu elección. Puedes usar WinRAR, 7-Zip u otra herramienta de compresión.
+  </Step>
+  <Step title="Localiza el archivo winmm.dll">
+    Dentro de la carpeta descomprimida encontrarás el archivo `winmm.dll`. Este es el único archivo que necesitas para que FSL funcione.
+  </Step>
+  <Step title="Navega a la carpeta de GTA V">
+    Necesitas ir a la carpeta donde está instalado GTA V, la misma carpeta donde se encuentra `GTA5.exe`.
+
+    La forma más rápida es:
+    1. Haz **clic derecho** sobre el icono de GTA V en tu escritorio o en Steam / Epic Games / Rockstar Launcher
+    2. Selecciona **"Abrir ubicación del archivo"**
+    3. Esto abrirá directamente la carpeta de instalación del juego
+  </Step>
+  <Step title="Copia winmm.dll en la carpeta de GTA V">
+    Copia el archivo `winmm.dll` que obtuviste en el paso anterior y pégalo en la carpeta de instalación de GTA V, en el mismo nivel que `GTA5.exe`.
+
+    Una vez copiado, la próxima vez que inicies GTA V FSL estará activo automáticamente.
+  </Step>
+</Steps>
+
+## Resumen de comportamiento
+
+| Situación | Comportamiento |
+|---|---|
+| `winmm.dll` presente | Guardado local en tu PC, sin sincronización con Rockstar |
+| `winmm.dll` eliminado | Guardado normal en la nube de Rockstar |
+| Sesión pública sin ser host | FSL no funciona correctamente |
+| Sesión pública siendo host | FSL funciona, puedes usar imán de jugadores |

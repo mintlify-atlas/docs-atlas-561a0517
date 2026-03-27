@@ -1,0 +1,65 @@
+---
+title: "Google no deja descargar"
+description: "Cómo descargar archivos que Chrome o Edge bloquean por razones de seguridad"
+---
+
+Chrome, Edge y otros navegadores basados en Chromium incluyen un sistema de análisis de seguridad integrado que revisa cada descarga antes de permitirla. Cuando este sistema detecta patrones asociados a software potencialmente peligroso, bloquea la descarga y muestra una advertencia.
+
+## Por qué el navegador bloquea los mod menus
+
+Los mod menus de GTA V activan estas advertencias porque:
+
+- **Inyectan archivos** en el proceso del juego durante su ejecución.
+- **Modifican ejecutables** o archivos del sistema del juego.
+- **Realizan cambios** que los sistemas de seguridad consideran comportamiento sospechoso.
+
+Estos comportamientos son similares a los de ciertos tipos de malware, por lo que el navegador los marca como descarga peligrosa aunque no lo sean. Se trata de un **falso positivo**: el archivo es seguro, pero el análisis automático no puede determinarlo con certeza.
+
+<Warning>
+  Aunque los mod menus de RTX Server son falsos positivos y no son maliciosos, descargar archivos pasando por encima de las advertencias del navegador siempre tiene un riesgo implícito. Descarga únicamente desde los enlaces oficiales publicados en el servidor de Discord o en las páginas oficiales de RTX Server.
+</Warning>
+
+## Cómo permitir la descarga en Chrome
+
+<Steps>
+  <Step title="Inicia la descarga">
+    Haz clic en el enlace de descarga oficial. Chrome mostrará una advertencia en la barra de descargas inferior o abrirá un aviso de seguridad.
+  </Step>
+  <Step title="Localiza la descarga bloqueada">
+    Si la barra de descargas muestra el archivo con una advertencia, haz clic en el icono de **flecha hacia arriba** o en los **tres puntos** junto al nombre del archivo.
+  </Step>
+  <Step title="Selecciona conservar el archivo">
+    En el menú desplegable, selecciona **Conservar** o **Descargar de todas formas**. Chrome puede pedirte una confirmación adicional indicando que el archivo puede ser peligroso; confirma que quieres descargarlo.
+  </Step>
+  <Step title="Accede al archivo descargado">
+    Una vez completada la descarga, el archivo estará disponible en tu carpeta de descargas habitual. Puedes proceder con la instalación.
+  </Step>
+</Steps>
+
+## Cómo permitir la descarga en Edge
+
+<Steps>
+  <Step title="Inicia la descarga">
+    Haz clic en el enlace de descarga oficial. Edge mostrará una notificación en la barra de descargas o bloqueará el archivo directamente.
+  </Step>
+  <Step title="Abre el panel de descargas">
+    Pulsa **Ctrl + J** o haz clic en el icono de descargas en la barra de herramientas para ver el listado de descargas recientes.
+  </Step>
+  <Step title="Busca el archivo bloqueado">
+    Localiza el archivo en la lista. Aparecerá con una advertencia de seguridad indicando que fue bloqueado.
+  </Step>
+  <Step title="Selecciona la opción para conservarlo">
+    Haz clic en los **tres puntos** junto al nombre del archivo y selecciona **Conservar** o **Mostrar más opciones** → **Conservar de todas formas**.
+  </Step>
+  <Step title="Confirma la descarga">
+    Edge puede mostrar una ventana de confirmación adicional. Confirma que deseas conservar el archivo para completar la descarga.
+  </Step>
+</Steps>
+
+## También necesitas desactivar el antivirus
+
+Además de los bloqueos del navegador, Windows Defender también puede impedir la descarga o eliminar el archivo automáticamente una vez descargado. Si tras seguir estos pasos el archivo sigue siendo bloqueado o desaparece, consulta la guía de [Antivirus de Windows](/troubleshooting/antivirus).
+
+<Tip>
+  Los archivos descargados directamente desde el servidor de Discord de RTX Server a veces evitan los filtros de seguridad del navegador, ya que Discord firma las descargas con sus propios certificados de seguridad. Si tienes problemas persistentes con Chrome o Edge, prueba a descargar el archivo desde el canal correspondiente en el [Discord oficial](https://discord.gg/b4bEeWZ4zA).
+</Tip>
